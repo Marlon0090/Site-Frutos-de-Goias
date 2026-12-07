@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#126b3a">
+  <title>Roleta Premiada | Frutos de Goiás Sorocaba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page-shell">
+    <header class="brand">
+      <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo Frutos de Goiás">
+      </div>
+
+      <div>
+        <div class="brand-name">FRUTOS DE GOIÁS</div>
+        <div class="brand-subtitle">Sorocaba</div>
+      </div>
+    </header>
+  </main>
+
+  <section class="hero">
+    <span class="eyebrow">UMA SURPRESA ESPERA POR VOCÊ</span>
+    <h1>Roleta <span>Premiada</span></h1>
+    <p class="intro">Clique no centro da roleta e descubra seu prêmio.</p>
+
+    <div class="game-card">
+      <div class="wheel-area" id="wheel-area">
+        <div class="pointer" aria-hidden="true"></div>
+        <div class="wheel-wrap">
+          <canvas id="wheel" width="620" height="620" role="button" tabindex="0"
+            aria-label="Clique no centro para girar a roleta"></canvas>
+          <button id="wheel-center" class="wheel-center" type="button" aria-label="Girar roleta">
+            <span>GIRE</span><small>& GANHE</small>
+          </button>
+        </div>
+      </div>
+      <p class="wheel-hint" id="wheel-hint">Toque no centro para girar</p>
+      <div class="prize-legend" aria-label="Prêmios disponíveis">
+        <div><i class="dot dot-1"></i><span>5% de desconto</span></div>
+        <div><i class="dot dot-2"></i><span>10% de desconto</span></div>
+        <div><i class="dot dot-3"></i><span>15% de desconto</span></div>
+        <div><i class="dot dot-4"></i><span>20% de desconto</span></div>
+        <div><i class="dot dot-5"></i><span>1 picolé grátis</span></div>
+      </div>
+    </div>
+
+    <section id="result" class="result-card" hidden aria-live="polite">
+      <div class="result-icon">✓</div>
+      <span class="eyebrow">SEU RESULTADO</span>
+      <h2 id="result-title">Você ganhou!</h2>
+      <p id="result-description"></p>
+      <div class="coupon">
+        <span>SEU CÓDIGO DO PRÊMIO</span>
+        <strong id="coupon-code"></strong>
+      </div>
+      <p class="result-help">Envie seu prêmio pelo WhatsApp e apresente a conversa no caixa da loja.</p>
+      <a id="whatsapp-link" class="button button-whatsapp" href="#" target="_blank" rel="noopener">
+        Enviar prêmio para WhatsApp
+      </a>
+    </section>
+  </section>
+
+  <footer>
+    <span>FRUTOS DE GOIÁS · SOROCABA</span>
+    <span>Feito de fruta. Feito para você. <b>♥</b></span>
+  </footer>
+  </main>
+
+  <div id="name-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form id="name-form" class="name-modal">
+      <div class="modal-logo-placeholder">
+        <img src="logo.png" alt="Logo Frutos de Goiás">
+      </div>
+      <span class="eyebrow">ROLETА PREMIADA</span>
+      <h2 id="modal-title">Vamos começar?</h2>
+      <p>Informe seu nome para liberar sua participação.</p>
+      <label for="name">Seu nome</label>
+      <input id="name" name="name" autocomplete="given-name" placeholder="Digite seu nome" maxlength="80" required>
+      <button class="button button-primary" type="submit">Continuar <span aria-hidden="true">↗</span></button>
+      <small>Ao continuar, você concorda com o uso do seu nome para identificar sua participação nesta campanha.</small>
+    </form>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
