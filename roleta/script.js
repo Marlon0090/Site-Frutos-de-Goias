@@ -1,10 +1,10 @@
 (() => {
   const prizes = [
-    { label: "5% OFF", name: "5% de desconto", chance: 69.5, color: "#e5f1e8", text: "#174d2d" },
+    { label: "5% OFF", name: "5% de desconto", chance: 0.5, color: "#e5f1e8", text: "#174d2d" },
     { label: "10% OFF", name: "10% de desconto", chance: 20, color: "#b9d9c2", text: "#174d2d" },
     { label: "15% OFF", name: "15% de desconto", chance: 7, color: "#78b58a", text: "#103d23" },
     { label: "20% OFF", name: "20% de desconto", chance: 3, color: "#398653", text: "#ffffff" },
-    { label: "1 PICOLÉ", name: "1 picolé grátis", chance: 0.5, color: "#0d5730", text: "#ffffff" }
+    { label: "1 PICOLÉ", name: "1 picolé grátis", chance: 69.5, color: "#0d5730", text: "#ffffff" }
   ];
 
   const canvas = document.getElementById("wheel");
